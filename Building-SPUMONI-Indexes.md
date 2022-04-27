@@ -43,4 +43,3 @@ Now, in terms of how to run `spumoni` to build the index using a file-list. You 
 ./spumoni build -i <file_list> -b <output_dir> -M -P
 ```
 
-***
