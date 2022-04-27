@@ -1,2 +1,0 @@
-[Headers](#headers)  
-    [Emphasis](#emphasis)
